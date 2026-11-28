@@ -1,21 +1,21 @@
 # Syncro
 
-Gestión de proyectos para equipos pequeños: startups, equipos remotos y agencias.
-Cubre el flujo completo, del backlog a la entrega.
+Project management for small teams: startups, remote teams and agencies.
+Covers the full flow, from backlog to delivery.
 
-## Qué incluye
+## What's included
 
-- Backlog y tablero Kanban colaborativo.
-- Planificación semanal y registro de tiempo.
-- Informes de horas estimadas y dedicadas.
-- Chat de proyecto y notificaciones.
+- Collaborative backlog and Kanban board.
+- Weekly planning and time tracking.
+- Estimated and dedicated hours reports.
+- Project chat and notifications.
 
 ## Stack
 
 Next.js · React · TypeScript · Prisma · PostgreSQL · Tailwind CSS · Vercel
 
-## Enlaces
+## Links
 
-- Web: [syncrowork.app](https://syncrowork.app)
-- Documentación: [syncro-docs.vercel.app](https://syncro-docs.vercel.app)
-- Contacto: [team@syncrowork.app](mailto:team@syncrowork.app)
+- Website: [syncrowork.app](https://syncrowork.app)
+- Documentation: [syncro-docs.vercel.app](https://syncro-docs.vercel.app)
+- Contact: [team@syncrowork.app](mailto:team@syncrowork.app)
