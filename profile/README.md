@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://syncrowork.app"><img alt="Website" src="https://img.shields.io/badge/Website-syncrowork.app-0A6B8E?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://syncro-docs.vercel.app"><img alt="Documentation" src="https://img.shields.io/badge/Docs-read-0A6B8E?style=for-the-badge&logo=readthedocs&logoColor=white" /></a>
+  <a href="https://syncrowork.app/en/help/"><img alt="Help Center" src="https://img.shields.io/badge/Help_Center-browse-0A6B8E?style=for-the-badge&logo=gitbook&logoColor=white" /></a>
   <a href="mailto:team@syncrowork.app"><img alt="Contact" src="https://img.shields.io/badge/Contact-team@syncrowork.app-0A6B8E?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
@@ -45,5 +45,5 @@
 ## Links
 
 - Website: [syncrowork.app](https://syncrowork.app)
-- Documentation: [syncro-docs.vercel.app](https://syncro-docs.vercel.app)
+- Help Center: [syncrowork.app/en/help](https://syncrowork.app/en/help/)
 - Contact: [team@syncrowork.app](mailto:team@syncrowork.app)
