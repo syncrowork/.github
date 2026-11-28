@@ -5,7 +5,7 @@
 <h1 align="center">Syncro</h1>
 
 <p align="center">
-  Project management for small teams — startups, remote teams and agencies.<br />
+  Project management for small teams: startups, remote teams and agencies.<br />
   From backlog to delivery, in one place.
 </p>
 
@@ -24,11 +24,11 @@
 
 ## What's included
 
-- 🗂️ **Backlog and Kanban board** — prioritise work and move tasks across columns while everyone sees the change in real time.
-- 🗓️ **Weekly planning** — plan the week, assign tasks and spot overloads before they happen.
-- ⏱️ **Time tracking** — log dedicated hours directly against the task, without leaving the project.
-- 📊 **Reports** — compare estimated and dedicated hours across projects, clients and periods.
-- 💬 **Chat and notifications** — keep decisions in the project chat and stay on top of mentions.
+- 🗂️ **Backlog and Kanban board**: prioritise work and move tasks across columns while everyone sees the change in real time.
+- 🗓️ **Weekly planning**: plan the week, assign tasks and spot overloads before they happen.
+- ⏱️ **Time tracking**: log dedicated hours directly against the task, without leaving the project.
+- 📊 **Reports**: compare estimated and dedicated hours across projects, clients and periods.
+- 💬 **Chat and notifications**: keep decisions in the project chat and stay on top of mentions.
 
 ## Built with
 
